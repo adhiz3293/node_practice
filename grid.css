@@ -1,0 +1,19 @@
+.items{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto;
+    align-items: start;
+    gap:10px
+}
+
+
+.item-container{
+    border: 2px solid greenyellow;
+    height: 150px;
+    padding: 10px;
+}
+
+
+.item-container.taller{
+    height: 240px;
+}

@@ -1,0 +1,23 @@
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;   
+    align-items: center;     
+}
+
+table {
+    border: 2px solid blue;
+}
+
+tr:nth-of-type(even) {
+    background-color: azure;
+}
+
+td, th {
+    border: 2px solid black;
+    padding: 10px;
+}
