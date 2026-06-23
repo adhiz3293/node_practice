@@ -8,4 +8,5 @@ This repository contains my Node.js practice programs covering:
 - EventEmitter
 - JSON Handling
 - CLI Calculator
-- Basic REST API using core modules
+- Basic REST API using core modules# node_practice
+node js and express js practices 
